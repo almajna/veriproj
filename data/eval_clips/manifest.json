@@ -1,0 +1,119 @@
+{
+  "dataset": "ArtificialAnalysis/Earnings22-Cleaned-AA",
+  "clips": [
+    {
+      "clip_id": "e22_01_tdk_q3_fy22",
+      "source_dataset": "ArtificialAnalysis/Earnings22-Cleaned-AA",
+      "source_id": "4483046",
+      "filename": "e22_01_tdk_q3_fy22.wav",
+      "title": "TDK Corporation Q3 FY2022 Earnings Briefing (Tetsuji Yamanishi)",
+      "domain": "Electronics & Passive Components (Japan)",
+      "topic": "TDK Corporation Q3 FY March 2022 financial results and ADAS passive components",
+      "start_sec": 89.35,
+      "end_sec": 149.95,
+      "duration_seconds": 60.6,
+      "reference_transcript": "Sales have increased by 26.3% year on year, and operating income have increased by 31.3% year on year. And for both the Q3 and the first nine months of the fiscal year have both and have recognized that all-time high. In the automobile markets, and uh due to that, uh the shortage of that the semiconductors, for example, and and that have lowered their production needs of the\u2026 and the year on year, but still that further development of EXP and that the further electrification of ADAS have increased in the number of components installed per vehicle that that that have had favorable for a business so that our business is steady and we could expand the sales of the the passive components as well as sensors. In ICT markets, and now still and some the the shortage of the uh semiconductors and uh push down to the production of smartphones and also they were lower than the last year, but our own components have adapted more in the smartphones",
+      "target_entities": [
+        "ADAS"
+      ]
+    },
+    {
+      "clip_id": "e22_02_qudian_q3_2021",
+      "source_dataset": "ArtificialAnalysis/Earnings22-Cleaned-AA",
+      "source_id": "4474955",
+      "filename": "e22_02_qudian_q3_2021.wav",
+      "title": "Qudian Inc. Q3 2021 Earnings Call (CEO Min Luo)",
+      "domain": "Fintech & Consumer Credit (China)",
+      "topic": "Qudian third quarter 2021 loan book results and Wanlimu education centers",
+      "start_sec": 138.65,
+      "end_sec": 224.55,
+      "duration_seconds": 85.9,
+      "reference_transcript": "Please go ahead. Hello everyone. Thank you for joining us on today's call. Amid fast evolving market conditions in the third quarter, we continued to execute prudent operational strategy in our cash credit business, ensuring our asset quality at a stable level. The transactions volume for our loan book business decreased sequentially by 2.1% to 3.4 billion RMB in this quarter. And our own balance sheet, loan balance decreased sequentially by 40.4% to three billion RMB. During the quarter, we continued to make steady progress with our Wanlimu kids business. As of December 12th, 2021. We had seven centers operating in Xiamen, Fuzhou, Shanghai and Shenzhen, all delivering high quality extracurricular activities, services and products to children and families.",
+      "target_entities": [
+        "Wanlimu",
+        "Xiamen",
+        "Fuzhou",
+        "Shanghai",
+        "Shenzhen"
+      ]
+    },
+    {
+      "clip_id": "e22_03_loma_negra_q3_2021",
+      "source_dataset": "ArtificialAnalysis/Earnings22-Cleaned-AA",
+      "source_id": "4468919_trimmed",
+      "filename": "e22_03_loma_negra_q3_2021.wav",
+      "title": "Loma Negra Q3 2021 Earnings Call (CEO Sergio Faifman)",
+      "domain": "Cement & Materials (Argentina)",
+      "topic": "Loma Negra third quarter 2021 cement EBITDA and L'Amal\u00ed plant expansion",
+      "start_sec": 168.7,
+      "end_sec": 226.4,
+      "duration_seconds": 57.7,
+      "reference_transcript": "Our high efficient production, standard enable us to delivery another robust quarter despite the impact of the normalization of operation and the subsequent effect of regularly seasonality maintenance cost and the higher energy input in our assessment EBITDA margins. Despite these effects, when measured in US dollar, our assessment EBITDA increased to 51 million from 48 million in third quarter 2020, even improving the result from last quarter, keeping the US dollar per ton above thirty dollars. Finally, regarding the expansion project of L\u2019Amal\u00ed, we are delivering cement to the market and already seeing promising result from the first production budget. We expect to show its benefits in the comings quarters.",
+      "target_entities": [
+        "EBITDA",
+        "L\u2019Amal\u00ed"
+      ]
+    },
+    {
+      "clip_id": "e22_04_gold_road_dec_2021",
+      "source_dataset": "ArtificialAnalysis/Earnings22-Cleaned-AA",
+      "source_id": "4482968",
+      "filename": "e22_04_gold_road_dec_2021.wav",
+      "title": "Gold Road Resources December 2021 Quarterly Call (Yamarna & Leadership)",
+      "domain": "Mining & Gold Exploration (Australia)",
+      "topic": "Gold Road Resources December 2021 quarterly production and Yamarna mineral resources",
+      "start_sec": 0.5,
+      "end_sec": 72.95,
+      "duration_seconds": 72.45,
+      "reference_transcript": "Thank you, Darcy, and welcome everyone to our December quarterly analyst call. December quarterly production showed a considerable improvement on the September quarter with record production throughput and improving grades, improving recoveries and improving cash flow. Unfortunately, delays accessing higher grade parts of the open pit resulted in lower grades than projected in our guidance. On the exploration front, today we announced a 70% increase in our 100% owned Yamarna resources. So they now sit at 0.5 million ounces. In the presentation today, we will be referring to the quarterly results slides that can be viewed on the live webcast, our website, or the ASX release. Those on the webcast are now also able to submit a question for us to address at the end of this call. On the call today we have Duncan Gibbs, Managing Director and CEO, John Mullumby, our recently appointed CFO, Andrew Tyrrell, General Manager of Discovery, and Hayden Bartrop, our Company Secretary and GM of Corporate Development.",
+      "target_entities": [
+        "Yamarna",
+        "Duncan Gibbs",
+        "John Mullumby",
+        "Andrew Tyrrell",
+        "Hayden Bartrop"
+      ]
+    },
+    {
+      "clip_id": "e22_05_polyus_q3_2021",
+      "source_dataset": "ArtificialAnalysis/Earnings22-Cleaned-AA",
+      "source_id": "4471586",
+      "filename": "e22_05_polyus_q3_2021.wav",
+      "title": "Polyus Q3 2021 Financial Results Call (TCC, Verninskoye & Natalka)",
+      "domain": "Precious Metals Mining",
+      "topic": "Polyus PJSC third quarter 2021 total cash cost, Verninskoye and Natalka gold operations",
+      "start_sec": 122.35,
+      "end_sec": 188.5,
+      "duration_seconds": 66.15,
+      "reference_transcript": "As we uh highlighted during the uh previous calls, TCC uh rose by 9% quarter on quarter to $427 per ounce. In terms of key factors which I would like to underscore, first is going to be uh a seasonal increase in output at the uh local operations. Uh secondly uh inflation cost consumables and uh uh spare parts. Uh uh next would be lower byproduct credit, which amounted to uh $5 per ounce in the third quarter versus $10 per ounce in the second quarter, and uh also finally a cessation of the regional investment project regime at Verninskoye from August uh 2021. And that increased applicable MET rate from 2.4% to 6%. Now, in terms of our positive developments, I would like to separately highlight the remarkable cost performance at Natalka uh on a standalone basis. TCC was uh approximately $340 per ounce, and that's the lowest number across operations uh during the period.",
+      "target_entities": [
+        "Verninskoye",
+        "Natalka"
+      ]
+    },
+    {
+      "clip_id": "e22_06_arqit_fy2021",
+      "source_dataset": "ArtificialAnalysis/Earnings22-Cleaned-AA",
+      "source_id": "4475604",
+      "filename": "e22_06_arqit_fy2021.wav",
+      "title": "Arqit Quantum Inc. FY2021 Debut Call (CEO David Williams)",
+      "domain": "Quantum Cybersecurity (UK)",
+      "topic": "Arqit Quantum Inc. NASDAQ SPAC listing with Centricus Acquisition Corp",
+      "start_sec": 126.75,
+      "end_sec": 195.55,
+      "duration_seconds": 68.8,
+      "reference_transcript": "Hello and welcome to Arqit Quantum Inc.'s debut fiscal year end conference call. It was a transformational year for Arqit, and we're very excited to discuss our performance and notable achievements with you. Since our year end of September coincided with the completion of our NASDAQ listing, and customer billings only began with commercial launch in the fourth quarter of the year, there's not a lot of new information. So I want to leave plenty of time for Q&A on business model and outlook. Before I begin, I would like to acknowledge a number of constituents who are instrumental in bringing our important product to the market. First, I'd like to acknowledge and thank the employees of Arqit, those that have been with us from the very beginning and recent joiners alike. We've assembled a team of hardworking and brilliant individuals who share our vision. Next, I'd like to acknowledge and thank Centricus Acquisition Corp and the leaders of that organization, Manfredi Lefebvre, Carlo Calabria and Garth Ritchie, for supporting the Arqit opportunity so strongly.",
+      "target_entities": [
+        "Arqit Quantum",
+        "Arqit",
+        "NASDAQ",
+        "Centricus Acquisition",
+        "Manfredi Lefebvre",
+        "Carlo Calabria",
+        "Garth Ritchie"
+      ]
+    }
+  ],
+  "gold_claims_file": "gold_claims.json",
+  "gold_claims_count": 16
+}

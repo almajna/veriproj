@@ -1,0 +1,132 @@
+{
+  "claims": [
+    {
+      "claim_id": "gold_ver_01",
+      "entity_group": "AMD",
+      "claim_type": "corporate_event",
+      "claim_text": "AMD completed its all-stock acquisition of adaptive computing leader Xilinx in February 2022.",
+      "verification_question": "Did AMD complete the all-stock acquisition of Xilinx in February 2022?",
+      "gold_verdict": "VERIFIED"
+    },
+    {
+      "claim_id": "gold_ver_02",
+      "entity_group": "Eli Lilly",
+      "claim_type": "corporate_event",
+      "claim_text": "In November 2023, the U.S. FDA approved Eli Lilly's Zepbound (tirzepatide) for chronic weight management in adults.",
+      "verification_question": "Did the FDA approve Eli Lilly's Zepbound (tirzepatide) for chronic weight management in November 2023?",
+      "gold_verdict": "VERIFIED"
+    },
+    {
+      "claim_id": "gold_ver_03",
+      "entity_group": "NVIDIA",
+      "claim_type": "numeric",
+      "claim_text": "NVIDIA reported third quarter fiscal 2025 Data Center revenue of $30.8 billion, up 112% year over year.",
+      "verification_question": "Did NVIDIA Q3 FY2025 Data Center revenue reach $30.8B, up 112% YoY?",
+      "gold_verdict": "VERIFIED"
+    },
+    {
+      "claim_id": "gold_ver_04",
+      "entity_group": "Arqit Quantum",
+      "claim_type": "corporate_event",
+      "claim_text": "Arqit Quantum Inc. completed its SPAC merger with Centricus Acquisition Corp and began trading on NASDAQ in September 2021.",
+      "verification_question": "Did Arqit Quantum merge with Centricus Acquisition Corp and list on NASDAQ in September 2021?",
+      "gold_verdict": "VERIFIED"
+    },
+    {
+      "claim_id": "gold_dis_01",
+      "entity_group": "NVIDIA",
+      "claim_type": "corporate_event",
+      "claim_text": "NVIDIA completed its $40 billion acquisition of Arm Limited from SoftBank in February 2022.",
+      "verification_question": "Did NVIDIA complete the acquisition of Arm Limited in February 2022?",
+      "gold_verdict": "DISPUTED"
+    },
+    {
+      "claim_id": "gold_dis_02",
+      "entity_group": "Qudian",
+      "claim_type": "numeric",
+      "claim_text": "In Q3 2021, Qudian's loan book transaction volume surged 45% sequentially to 12.8 billion RMB.",
+      "verification_question": "Did Qudian's Q3 2021 loan book transaction volume increase 45% sequentially to 12.8B RMB?",
+      "gold_verdict": "DISPUTED"
+    },
+    {
+      "claim_id": "gold_dis_03",
+      "entity_group": "Arqit Quantum",
+      "claim_type": "corporate_event",
+      "claim_text": "Arqit Quantum Inc. terminated its SPAC business combination with Centricus Acquisition Corp in September 2021 and remained privately held.",
+      "verification_question": "Did Arqit Quantum terminate its Centricus SPAC merger in September 2021 and stay private?",
+      "gold_verdict": "DISPUTED"
+    },
+    {
+      "claim_id": "gold_dis_04",
+      "entity_group": "AMD",
+      "claim_type": "corporate_event",
+      "claim_text": "Intel Corporation completed the all-stock acquisition of FPGA maker Xilinx in February 2022.",
+      "verification_question": "Did Intel acquire Xilinx in February 2022?",
+      "gold_verdict": "DISPUTED"
+    },
+    {
+      "claim_id": "gold_ctx_01",
+      "entity_group": "Eli Lilly",
+      "claim_type": "numeric",
+      "claim_text": "Eli Lilly's Zepbound achieved 25.3% mean weight reduction across all standard 72-week Phase 3 obesity trial dosing arms.",
+      "verification_question": "Did Zepbound achieve 25.3% mean weight loss across all 72-week Phase 3 dosing arms?",
+      "gold_verdict": "NEEDS_CONTEXT"
+    },
+    {
+      "claim_id": "gold_ctx_02",
+      "entity_group": "Loma Negra",
+      "claim_type": "numeric",
+      "claim_text": "Loma Negra's Q3 2021 adjusted EBITDA increased in both inflation-adjusted Argentine pesos and US dollars to $51 million.",
+      "verification_question": "Did Loma Negra's Q3 2021 adjusted EBITDA increase in both Argentine pesos and US dollars?",
+      "gold_verdict": "NEEDS_CONTEXT"
+    },
+    {
+      "claim_id": "gold_ctx_03",
+      "entity_group": "Polyus",
+      "claim_type": "numeric",
+      "claim_text": "Polyus lowered its consolidated company-wide total cash cost (TCC) to $340 per ounce across all operations in Q3 2021.",
+      "verification_question": "Was Polyus's consolidated Q3 2021 TCC $340 per ounce across all mines?",
+      "gold_verdict": "NEEDS_CONTEXT"
+    },
+    {
+      "claim_id": "gold_ctx_04",
+      "entity_group": "TDK Corporation",
+      "claim_type": "corporate_event",
+      "claim_text": "Global automobile and smartphone unit production expanded year on year in Q3 FY2022, lifting TDK Corporation's sales by 26.3%.",
+      "verification_question": "Did global auto and smartphone production units expand YoY in Q3 FY2022 alongside TDK's 26.3% sales growth?",
+      "gold_verdict": "NEEDS_CONTEXT"
+    },
+    {
+      "claim_id": "gold_unv_01",
+      "entity_group": "Helixion Bio",
+      "claim_type": "numeric",
+      "claim_text": "Privately held stealth startup Helixion Bio signed $42.5 million in classified biodefense contracts in October 2026.",
+      "verification_question": "Did Helixion Bio sign $42.5M in classified biodefense contracts in October 2026?",
+      "gold_verdict": "UNVERIFIABLE"
+    },
+    {
+      "claim_id": "gold_unv_02",
+      "entity_group": "TDK Corporation",
+      "claim_type": "numeric",
+      "claim_text": "TDK Corporation's internal unpublished employee cafeteria meal subsidy at its Akita plant totaled exactly 412.6 million yen in Q3 FY2022.",
+      "verification_question": "Was TDK's internal Akita plant cafeteria subsidy 412.6M yen in Q3 FY2022?",
+      "gold_verdict": "UNVERIFIABLE"
+    },
+    {
+      "claim_id": "gold_unv_03",
+      "entity_group": "Arqit Quantum",
+      "claim_type": "numeric",
+      "claim_text": "Arqit Quantum's internal engineering Slack workspace logged 184,320 messages during August 2021 prior to its NASDAQ debut.",
+      "verification_question": "Did Arqit Quantum's internal Slack workspace log 184,320 messages in August 2021?",
+      "gold_verdict": "UNVERIFIABLE"
+    },
+    {
+      "claim_id": "gold_unv_04",
+      "entity_group": "Veltrix Photonics",
+      "claim_type": "product_spec",
+      "claim_text": "Unlisted stealth startup Veltrix Photonics taped out a 1.4-nanometer optical interconnect chip in Zurich last week.",
+      "verification_question": "Did stealth startup Veltrix Photonics tape out a 1.4nm optical chip in Zurich?",
+      "gold_verdict": "UNVERIFIABLE"
+    }
+  ]
+}
